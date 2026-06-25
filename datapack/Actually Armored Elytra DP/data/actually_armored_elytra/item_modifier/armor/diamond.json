@@ -1,0 +1,11 @@
+{
+  "function": "minecraft:set_components",
+  "components": {
+    "minecraft:equippable": {
+      "slot": "chest",
+      "asset_id": "armored_elytra:diamond_elytra"
+    },
+    "minecraft:item_model": "minecraft:diamond_chestplate",
+    "item_name": "Armored Elytra"
+  }
+}

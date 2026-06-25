@@ -1,0 +1,39 @@
+{
+ "parent": "minecraft:item/elytra_broken",
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [0, 1.9, 1],
+      "scale": [0.5499, 0.5499, 0.54]
+    },
+    "thirdperson_lefthand": {
+      "translation": [0, 1.9, 1],
+      "scale": [0.5499, 0.5499, 0.54]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -90, 25],
+      "translation": [1.13, 1.96742, 1.70476],
+      "scale": [0.6799, 0.6799, 0.6799]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, -90, 25],
+      "translation": [1.13, 1.96742, 1.70476],
+      "scale": [0.6799, 0.6799, 0.6799]
+    },
+    "ground": {
+      "translation": [0, 1, 0],
+      "scale": [0.499, 0.499, 0.49]
+    },
+    "gui": {
+      "translation": [0, -2, 0]
+    },
+    "head": {
+      "rotation": [0, 180, 0],
+      "translation": [0, 11, 7],
+      "scale": [0.9999, 0.9999, 0.95]
+    },
+    "fixed": {
+      "translation": [0, -2, 0],
+      "scale": [0.9999, 0.9999, 0.95]
+    }
+  }
+}

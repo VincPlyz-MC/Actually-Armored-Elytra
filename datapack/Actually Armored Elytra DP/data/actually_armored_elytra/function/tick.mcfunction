@@ -1,0 +1,2 @@
+schedule function actually_armored_elytra:tick 1t
+function actually_armored_elytra:model/init
