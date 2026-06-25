@@ -8,13 +8,17 @@
         "texture": "minecraft:leather"
       },
       {
-        "texture": "minecraft:leather_overlay"
+        "texture": "minecraft:leather_overlay",
+        "dyeable": {
+          "color_when_undyed": -6265536
+        }
       }
     ],
-    "wings": [{
-      "texture": "minecraft:elytra",
-      "use_player_texture": true
-     }
+    "wings": [
+      {
+        "texture": "minecraft:elytra",
+        "use_player_texture": true
+      }
     ]
   }
 }

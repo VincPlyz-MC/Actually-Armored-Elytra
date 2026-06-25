@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "inventory_changed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "minecraft:periodic_tick": 1
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "actually_armored_elytra:model/init"
+  }
+}

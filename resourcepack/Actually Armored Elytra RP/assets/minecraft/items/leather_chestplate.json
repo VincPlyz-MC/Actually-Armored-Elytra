@@ -3,11 +3,9 @@
     "type": "minecraft:condition",
     "property": "minecraft:has_component",
     "component": "glider",
-
     "on_false": {
       "type": "minecraft:select",
       "property": "minecraft:trim_material",
-
       "fallback": {
         "type": "minecraft:model",
         "model": "minecraft:item/leather_chestplate",
@@ -18,7 +16,6 @@
           }
         ]
       },
-
       "cases": [
         {
           "model": {
@@ -165,33 +162,75 @@
         }
       ]
     },
-
-
-
     "on_true": {
       "type": "minecraft:composite",
       "models": [
         {
           "type": "minecraft:condition",
           "property": "minecraft:broken",
-
           "on_false": {
             "type": "minecraft:model",
-            "model": "minecraft:item/armored_elytra/elytra"
+            "model": "minecraft:item/elytra",
+            "transformation": {
+              "translation": [
+                0.0001,
+                -0.1,
+                0.005
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                0.999,
+                1,
+                0.990
+              ]
+            }
           },
-
           "on_true": {
             "type": "minecraft:model",
-            "model": "minecraft:item/armored_elytra/elytra_broken"
+            "model": "minecraft:item/elytra_broken",
+            "transformation": {
+              "translation": [
+                0.0001,
+                -0.1,
+                0.005
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                0.999,
+                1,
+                0.990
+              ]
+            }
           }
         },
         {
           "type": "minecraft:select",
           "property": "minecraft:trim_material",
-          
           "fallback": {
             "type": "minecraft:model",
-            "model": "minecraft:item/armored_elytra/leather_chestplate",
+            "model": "minecraft:item/leather_chestplate",
             "tints": [
               {
                 "type": "minecraft:dye",
@@ -199,12 +238,11 @@
               }
             ]
           },
-
           "cases": [
             {
               "model": {
                 "type": "minecraft:model",
-                "model": "minecraft:item/armored_elytra/leather_chestplate_quartz_trim",
+                "model": "minecraft:item/leather_chestplate_quartz_trim",
                 "tints": [
                   {
                     "type": "minecraft:dye",
@@ -217,7 +255,7 @@
             {
               "model": {
                 "type": "minecraft:model",
-                "model": "minecraft:item/armored_elytra/leather_chestplate_iron_trim",
+                "model": "minecraft:item/leather_chestplate_iron_trim",
                 "tints": [
                   {
                     "type": "minecraft:dye",
@@ -230,7 +268,7 @@
             {
               "model": {
                 "type": "minecraft:model",
-                "model": "minecraft:item/armored_elytra/leather_chestplate_netherite_trim",
+                "model": "minecraft:item/leather_chestplate_netherite_trim",
                 "tints": [
                   {
                     "type": "minecraft:dye",
@@ -243,7 +281,7 @@
             {
               "model": {
                 "type": "minecraft:model",
-                "model": "minecraft:item/armored_elytra/leather_chestplate_redstone_trim",
+                "model": "minecraft:item/leather_chestplate_redstone_trim",
                 "tints": [
                   {
                     "type": "minecraft:dye",
@@ -256,7 +294,7 @@
             {
               "model": {
                 "type": "minecraft:model",
-                "model": "minecraft:item/armored_elytra/leather_chestplate_copper_trim",
+                "model": "minecraft:item/leather_chestplate_copper_trim",
                 "tints": [
                   {
                     "type": "minecraft:dye",
@@ -269,7 +307,7 @@
             {
               "model": {
                 "type": "minecraft:model",
-                "model": "minecraft:item/armored_elytra/leather_chestplate_gold_trim",
+                "model": "minecraft:item/leather_chestplate_gold_trim",
                 "tints": [
                   {
                     "type": "minecraft:dye",
@@ -282,7 +320,7 @@
             {
               "model": {
                 "type": "minecraft:model",
-                "model": "minecraft:item/armored_elytra/leather_chestplate_emerald_trim",
+                "model": "minecraft:item/leather_chestplate_emerald_trim",
                 "tints": [
                   {
                     "type": "minecraft:dye",
@@ -295,7 +333,7 @@
             {
               "model": {
                 "type": "minecraft:model",
-                "model": "minecraft:item/armored_elytra/leather_chestplate_diamond_trim",
+                "model": "minecraft:item/leather_chestplate_diamond_trim",
                 "tints": [
                   {
                     "type": "minecraft:dye",
@@ -308,7 +346,7 @@
             {
               "model": {
                 "type": "minecraft:model",
-                "model": "minecraft:item/armored_elytra/leather_chestplate_lapis_trim",
+                "model": "minecraft:item/leather_chestplate_lapis_trim",
                 "tints": [
                   {
                     "type": "minecraft:dye",
@@ -321,7 +359,7 @@
             {
               "model": {
                 "type": "minecraft:model",
-                "model": "minecraft:item/armored_elytra/leather_chestplate_amethyst_trim",
+                "model": "minecraft:item/leather_chestplate_amethyst_trim",
                 "tints": [
                   {
                     "type": "minecraft:dye",
@@ -334,7 +372,7 @@
             {
               "model": {
                 "type": "minecraft:model",
-                "model": "minecraft:item/armored_elytra/leather_chestplate_resin_trim",
+                "model": "minecraft:item/leather_chestplate_resin_trim",
                 "tints": [
                   {
                     "type": "minecraft:dye",
@@ -344,7 +382,31 @@
               },
               "when": "minecraft:resin"
             }
-          ]
+          ],
+          "transformation": {
+            "translation": [
+              0,
+              0.05,
+              -0.00001
+            ],
+            "left_rotation": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "right_rotation": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
         }
       ]
     }

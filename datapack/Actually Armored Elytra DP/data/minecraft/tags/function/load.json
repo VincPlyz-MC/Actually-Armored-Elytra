@@ -1,6 +1,6 @@
 {
   "replace": false,
   "values": [
-    "actually_armored_elytra:tick"
+    "actually_armored_elytra:load"
   ]
 }
